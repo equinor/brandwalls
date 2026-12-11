@@ -16,6 +16,7 @@ permissions:
 jobs:
   deploy-production:
     runs-on: ubuntu-latest
+    environment: production
     env:
       DOCKER_BUILDKIT: 1
     steps:
