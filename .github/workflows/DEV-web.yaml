@@ -14,6 +14,7 @@ permissions:
 jobs:
   deploy-development:
     runs-on: ubuntu-latest
+    environment: development
     env:
       DOCKER_BUILDKIT: 1
     steps:
