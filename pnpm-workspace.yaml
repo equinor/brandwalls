@@ -13,9 +13,12 @@ overrides:
   dompurify: 3.4.17
   source-map-js: 1.2.2
   sharp: 0.35.5
-  vite: 8.2.4
+  vite: 8.3.7
   zod: 4.6.6
 minimumReleaseAge: 10080
+# Security exception for GHSA-588: Vite 8.3.7 contains the patched resolver.
+minimumReleaseAgeExclude:
+  - vite@8.3.7
 blockExoticSubdeps: true
 # Ignore trust policy assuming they are safe due to their age
 trustPolicyIgnoreAfter: 10080
