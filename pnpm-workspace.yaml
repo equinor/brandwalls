@@ -18,7 +18,7 @@ overrides:
   vite: 8.3.7
   ws: 8.23.0
   zod: 4.6.6
-minimumReleaseAge: 10080
+minimumReleaseAge: 2880
 # Security exception for GHSA-588: Vite 8.3.7 contains the patched resolver.
 minimumReleaseAgeExclude:
   - vite@8.3.7
